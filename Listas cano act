@@ -311,12 +311,12 @@ acestream://dd75e480b208503352b9b53e24becc4557a54fc4
 #EXTINF:-1 group-title="UFC",UFC *
 acestream://c30a60aee5d8b3391accd2ccbea3618214b71c06
 #EXTINF:-1 group-title="UFC",UFC **
-acestream://94924ac6dab26f7210fe2781625d2cf5d0b846a
+acestream://94924ac6dab26f7210fe2781625d2cf5d0b846a7
 
 
 
 
-VACACIONES EN EL MAR
+
 #EXTM3U url-tvg="https://raw.githubusercontent.com/davidmuma/EPG_dobleM/refs/heads/master/guiatv.xml,https://epgshare01.online/epgshare01/epg_ripper_NL1.xml.gz,https://raw.githubusercontent.com/davidmuma/EPG_dobleM/master/guiatv.xml" refresh="3600"
 #EXTVLCOPT:network-caching=1000
 
