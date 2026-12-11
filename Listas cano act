@@ -14,12 +14,12 @@
 #EXTGRP: group-title="RFEF TV" group-logo="https://rfef.es/themes/custom/rfef/img/rfef-share.png"
 #EXTGRP: group-title="TDT" group-logo="https://i.ibb.co/j9xn42jB/logo-tdt.png"
 #EXTGRP: group-title="LA QUE SE AVECINA" group-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Dazn-logo.png/601px-Dazn-logo.png"
-EXTGRP: group-title="GH VIP DIRECTO" group-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReHvXzqt9UWv-hHmNmnCyzgm55I0b_4muYuxE_KoVN-eFI5RouGcbDuyUw&s=10"
+EXTGRP: group-title="GH VIP DIRECTO" group-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-9GQ3MjwNDjf3Qz8uXe96fJE-ms2WtOFgztuKPVsPWupWvFvcbgXCvQY&s=10"
 
 
 
 
-#EXTINF:-1 tvg-id="GH VIP DIRECTO" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOJNpcq3Z3dzkenR05XYs7PtqHuYWQ-8ScK7wO8CZvpQ&s=10" group-title="GH VIP DIRECTO", GH VIP 9*
+#EXTINF:-1 tvg-id="GH VIP DIRECTO" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-9GQ3MjwNDjf3Qz8uXe96fJE-ms2WtOFgztuKPVsPWupWvFvcbgXCvQY&s=10" group-title="GH VIP DIRECTO", GH VIP 9*
 http://line.tvplus4u.xyz:80/play/live.php?mac=00:1B:79:4A:5C:0E&stream=1975904&extension=ts&play_token=qwxCma5OLu
 
 
