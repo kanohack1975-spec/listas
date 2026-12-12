@@ -263,6 +263,10 @@ acestream://5b7cdad234fe3a5ff928397fc9461f7240b67553
 acestream://3a88d7f05db09801e240144ab576b84c39ebed6c
 #EXTINF:-1 tvg-id="Telecinco HD" tvg-logo="https://i.ibb.co/81wJ3GH/telecinco.png" group-title="TDT",Telecinco 1080p **
 acestream://89d11458b0c935e8d017a2bef7d08db1c24b26ec
+#EXTINF:-1 tvg-id="Telecinco HD" tvg-logo="https://i.ibb.co/81wJ3GH/telecinco.png" group-title="TDT",Telecinco opc2 **
+http://45.89.50.9:8080//live/VIP018211742742797372/db74e056103c/647.ts?token=TxBbUEFZGgNDXVoOD1NaAA9RVlABBwADUgNTUlEMVlQGAgcCVAMPXVgbFRREQRFcVwtsWFNECwZVAEgUQEsAE2tbVxMIEwsOWA8OAhUZQU1fC1YTDVcGCVMFVg8EDlxNFkJaVRALGgxQCA8BFRlBXE4SVkNZB11vBVISX1ZdR1taR19dHhNXVz5dXFtWWwcbDEQCExtEWEMRFV5YQFQJTRZQWkVAUExcQwMbAQUDURsaRFBeQghFQhgVXhRwa0dNFldLRVdfS1AOVxsMFUEQGxpEWkJoFFRDFUUBV1hdF0MOEAMTHhNVWBlmWllZWwZaQg9cX0RECxJQFUgUWFcLCEBdQW5CWFwbWxsPBAMBQUQ=
+
+
 #EXTINF:-1 group-title="DEPORTES",A Punt 1080p *
 acestream://6a8d983e427264f95610ba86af0fe1175c1d956a
 #EXTINF:-1 group-title="DEPORTES",A Punt 1080p *
