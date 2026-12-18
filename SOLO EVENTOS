@@ -1,15 +1,23 @@
-M+LA LIGA
-0b5f802f2de6488b4023d0f05195486e19d81ed7
+#EXTM3U url-tvg="https://raw.githubusercontent.com/davidmuma/EPG_dobleM/refs/heads/master/guiatv.xml,https://epgshare01.online/epgshare01/epg_ripper_NL1.xml.gz,https://raw.githubusercontent.com/davidmuma/EPG_dobleM/master/guiatv.xml" refresh="3600"
+#EXTVLCOPT:network-caching=1000
 
-M+
-67121cbb722b88ce4489717e9a87a26f60184ec9
+#EXTINF:-1 tvg-id="M+LA LIGA" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2025/12/dazn-baloncesto-movistar-plus.png" group-title="BALONCESTO",M+LA LIGA*
+acestream://0b5f802f2de6488b4023d0f05195486e19d81ed7
 
-DAZN LIGA
-3097d7e7ff0fe414711ee067a841168b6f5671cb
+#EXTINF:-1 tvg-id="M+" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2025/12/dazn-baloncesto-movistar-plus.png" group-title="BALONCESTO",M+*
+acestream://67121cbb722b88ce4489717e9a87a26f60184ec9
 
-LIGA 2ª
-135c420f704d717b8913b2a66b2722fd6b2c127c
+#EXTINF:-1 tvg-id="DAZN LA LIGA" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2025/12/dazn-baloncesto-movistar-plus.png" group-title="BALONCESTO",DAZN LA LIGA*
+acestream://3097d7e7ff0fe414711ee067a841168b6f5671cb
 
-LA LIGA HDR EVENTUAL
-79c9dbec46dfa7de3acea6e5e05118e17dc0f065
+#EXTINF:-1 tvg-id="LIGA 2ª" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2025/12/dazn-baloncesto-movistar-plus.png" group-title="BALONCESTO", LIGA 2ª*
+acestream://135c420f704d717b8913b2a66b2722fd6b2c127c
+
+#EXTINF:-1 tvg-id="LA LIGA HDR EVENTUAL" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2025/12/dazn-baloncesto-movistar-plus.png" group-title="BALONCESTO",LA LIGA HDR EVENTUAL*
+acestream://79c9dbec46dfa7de3acea6e5e05118e17dc0f065
+
+#EXTINF:-1 tvg-id="DAZN Baloncesto" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2025/12/dazn-baloncesto-movistar-plus.png" group-title="BALONCESTO",DAZN Baloncesto 720p *
+acestream://
+
+
 
