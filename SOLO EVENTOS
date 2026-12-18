@@ -2,7 +2,7 @@
 #EXTVLCOPT:network-caching=1000
 
 #EXTGRP: group-title="FÚTBOL" group-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnkSP650gWztP1a3hB8yX8fYzAGAVOOkYCueEtK3vqgw&s=10
-#EXTGRP: group-title="LA CASA DE LOS GEMELOS VIP" group-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQRTqqPbS1hbqjzN4WmuS6ScELT24-29TQDa6Qidmw9Q&s
+#EXTGRP: group-title="LA CASA DE LOS GEMELOS VIP" group-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqlIT-D_68eA-1dWNQxrKwVs3tcqWKEPaCByeHuM6YOk6tpqSO4J-GrFUQ&s=10
 
 #EXTINF:-1 tvg-id="M+LA LIGA" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnkSP650gWztP1a3hB8yX8fYzAGAVOOkYCueEtK3vqgw&s=10" group-title="FÚTBOL",M+LA LIGA*
 acestream://0b5f802f2de6488b4023d0f05195486e19d81ed7
