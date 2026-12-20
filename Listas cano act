@@ -18,6 +18,8 @@
 #EXTGRP: group-title="GH VIP DIRECTO" group-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-9GQ3MjwNDjf3Qz8uXe96fJE-ms2WtOFgztuKPVsPWupWvFvcbgXCvQY&s=10"
 
 
+#EXTINF:-1 tvg-id="LA CASA DE LOS GEMELOS VIP" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQRTqqPbS1hbqjzN4WmuS6ScELT24-29TQDa6Qidmw9Q&s" group-title="LA CASA DE LOS GEMELOS VIP", LA CASA DE LOS GEMELOS VIP*
+https://www.youtube.com/live/vUFGfhyy8PY
 
 
 #EXTINF:-1 tvg-id="GH VIP DIRECTO" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-9GQ3MjwNDjf3Qz8uXe96fJE-ms2WtOFgztuKPVsPWupWvFvcbgXCvQY&s=10" group-title="GH VIP DIRECTO", GH VIP 9*
